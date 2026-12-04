@@ -14,7 +14,7 @@
 
 桌面截图（Ubuntu 默认的 20.04 Focal Fossa 紫色壁纸，右上角时间 2026/12/2 10:23）：
 
-![Ubuntu 桌面](pic/03_ubuntu_desktop.png)
+![Ubuntu 桌面](../img/03_ubuntu_desktop.png)
 
 
 
@@ -118,11 +118,11 @@ Hello Worldacetriggerex@ubuntu:~/文档$
 
 
 
-![终端编译运行结果](pic/02_terminal_gpp.png)
+![终端编译运行结果](../img/02_terminal_gpp.png)
 
 完整界面（左边资源管理器、中间代码、下边终端，左下角"问题 2"）：
 
-![VS Code 编译运行 hello.cpp](pic/01_vscode_hello.png)
+![VS Code 编译运行 hello.cpp](../img/01_vscode_hello.png)
 
 
 
