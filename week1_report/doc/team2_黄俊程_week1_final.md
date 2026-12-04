@@ -142,6 +142,9 @@ Ubuntu20.04系统没有针对联想拯救者R9000P2025所使用的MT7925网卡�
 sudo apt install g++
 ```
 
+## 4 心得
+总之算是搞会了装双系统的操作，虽然碍于电脑硬件问题只能虚拟机，但积累了经验
+把初中学的C++捡了回来，之后应该会更顺畅
 
 
 
@@ -150,11 +153,4 @@ sudo apt install g++
 
 
 
-## 附：原始任务书要点（摘录）
-
-1. 双系统安装（Win11 + Ubuntu 20.04）虽然实际上根本没装
-2. VSCode 安装与使用
-3. Ubuntu 基础配置：git、vim、curl、build-essential
-4. Git 基础操作：init / config / add / commit / branch -M main / remote add origin / push -u origin main
-5. Markdown 报告规范：`#` 标题、`**加粗**`、代码块；交 `team_xxx_week1_draft.md` 和 `team_xxx_week1_final.md`
 
