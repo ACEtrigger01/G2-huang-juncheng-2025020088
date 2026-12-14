@@ -19,7 +19,7 @@
 | 系统 | Ubuntu 20.04.6 LTS（kernel 5.15.0-139-generic，x86_64） |
 | Python | 3.8.10 |
 | ROS | ROS Noetic（ros_comm 1.17.4） |
-| Gazebo | Gazebo Classic 11（ros-noetic-gazebo-ros-pkgs 2.9.3） |
+| Gazebo | Gazebo Classic 11.15.1（ros-noetic-gazebo-ros-pkgs 2.9.3） |
 | 工作空间 | `~/catkin_ws`，功能包 `beginner_tutorials`（复用 week2 建的包） |
 
 本周新增目录：`~/Week3/{srv,scripts,urdf,worlds,launch,bags,rviz}` 用来存放要提交的材料，`frames.pdf` 也生成在 `~/Week3/` 下。
