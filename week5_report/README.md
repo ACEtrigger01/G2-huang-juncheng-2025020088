@@ -34,3 +34,7 @@ python code/run_all.py
 ```
 
 详见 [code/README.md](code/README.md)。自动检查结果见 [result/validation.txt](result/validation.txt)，报告见 [doc/team_黄俊程_week5_final.md](doc/team_黄俊程_week5_final.md)。
+
+## 补充材料：起点段 0–10 s 交叉核对
+
+见 [start_0_10s_crosscheck/README.md](start_0_10s_crosscheck/README.md)：包含对应时间段与关键事件表、位移—时间图、轨迹图、K001/K002/K003 扫描快照、静止/未补偿/里程计初值/ICP 叠合对照及简短结论；原始逐帧数据在同目录 CSV 中。
